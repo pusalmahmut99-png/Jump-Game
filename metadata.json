@@ -1,0 +1,6 @@
+{
+  "name": "Zıpla Vadi",
+  "description": "Akıcı 2D mobil platform ve koşu oyunu — gerçek GLB modellerle çift zıplama, hava atılımı ve engelleri aşma macerası.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
